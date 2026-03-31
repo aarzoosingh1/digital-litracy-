@@ -1,0 +1,14 @@
+## Email 2: Internship Inquiry
+**Subject:** Summer Internship Inquiry - B.Tech CSE Student - Aarzoo
+
+Dear Internship Coordinator,
+
+I am a first-year B.Tech Computer Science student at VIT Bhopal University, and I am writing to express my strong interest in a summer internship opportunity with Google.
+
+I have been following your company's work in GoLang Development, and I am eager to apply my skills in a professional environment. My current technical focus includes Java and open-source contribution.
+
+I have attached my resume for your review and would appreciate the opportunity to discuss how I could contribute to your team this summer. Thank you for your time and consideration.
+
+Best regards, <br>
+Aarzoo <br>
+8108930943
